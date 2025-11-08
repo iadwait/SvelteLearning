@@ -1,5 +1,6 @@
 <script>
 	import Parent from '$lib/parent.svelte';
+	import TODOList from '$lib/MiniTODOList/TODOList.svelte';
 	let message = "Welcome to Svelte Learning!";
 	let count = 0;
 	$: doubleCount = count * 2;
@@ -41,4 +42,7 @@
 		<li>{index + 1}: {fruit}</li>
 	{/each}
 </ul>
+<h4>-------------------------------------------------------</h4>
+<h2>Mini Project with Basic Concepts</h2>
+<TODOList />
 <h4>-------------------------------------------------------</h4>
