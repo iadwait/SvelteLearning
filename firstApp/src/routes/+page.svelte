@@ -1,13 +1,27 @@
 <script>
+	import Parent from '$lib/parent.svelte';
 	let message = "Welcome to Svelte Learning!";
 	let count = 0;
 	$: doubleCount = count * 2;
+	let name = "";
 </script>
 
 <h1>{message}</h1>
+
 <h4>-------------------------------------------------------</h4>
 <h2>Reactivity</h2>
 <button on:click={() => count++}>Count: {count}</button>
 <p>Double: {doubleCount}</p>
 
+<h4>-------------------------------------------------------</h4>
+<h2>Props and component communication - Pass data between components</h2>
+<Parent/>
+
+<h4>-------------------------------------------------------</h4>
+<h2>Event handling & two-way binding in Svelte</h2>
+<p>On click event</p>
+<button on:click={() => count++}>Count: {count}</button>
+<p>Two way binding</p>
+<input type="text" bind:value={name} />
+<p>Hello, {name}!</p>
 <h4>-------------------------------------------------------</h4>
