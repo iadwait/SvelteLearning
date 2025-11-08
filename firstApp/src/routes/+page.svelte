@@ -1,6 +1,8 @@
 <script>
 	import Parent from '$lib/parent.svelte';
 	import TODOList from '$lib/MiniTODOList/TODOList.svelte';
+	import { storeCount, doubleStoreCount } from '$lib/store.js';
+	import { time } from '$lib/store.js';
 	let message = "Welcome to Svelte Learning!";
 	let count = 0;
 	$: doubleCount = count * 2;
@@ -45,4 +47,16 @@
 <h4>-------------------------------------------------------</h4>
 <h2>Mini Project with Basic Concepts</h2>
 <TODOList />
+<h4>-------------------------------------------------------</h4>
+<h2>Store</h2>
+<h4>Writable Store</h4>
+<button on:click={() => {storeCount.update(n => n + 1)}}>Increment count present in store</button>
+<!-- $ below is auto subscribe means connect and fetch live value from store -->
+<p>StoreCount: {$storeCount}</p> 
+
+<h4>Readable Store</h4>
+<p>Current time: {$time.toLocaleTimeString()}</p>
+
+<h4>Derived Store</h4>
+<p>DoubleStoreCount: {$doubleStoreCount}</p>
 <h4>-------------------------------------------------------</h4>
