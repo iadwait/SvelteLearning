@@ -4,6 +4,8 @@
 	let count = 0;
 	$: doubleCount = count * 2;
 	let name = "";
+	let loggedIn = false;
+	let fruits = ["Apple", "Banana", "Orange", "Mango"];
 </script>
 
 <h1>{message}</h1>
@@ -24,4 +26,19 @@
 <p>Two way binding</p>
 <input type="text" bind:value={name} />
 <p>Hello, {name}!</p>
+<h4>-------------------------------------------------------</h4>
+<h2>Conditional Rendering & Loops in Svelte</h2>
+<button on:click={() => loggedIn=!loggedIn}>Toggle LoggedIn: {loggedIn}</button>
+{#if loggedIn}
+	<p>Logged In</p>
+{:else}
+<p>Not Logged In</p>
+{/if}
+
+<p>Loops #each</p>
+<ul>
+	{#each fruits as fruit, index}
+		<li>{index + 1}: {fruit}</li>
+	{/each}
+</ul>
 <h4>-------------------------------------------------------</h4>
