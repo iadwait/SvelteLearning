@@ -3,6 +3,7 @@
 	import TODOList from '$lib/MiniTODOList/TODOList.svelte';
 	import { storeCount, doubleStoreCount } from '$lib/store.js';
 	import { time } from '$lib/store.js';
+	import LifecycleHooks from '$lib/LifecycleHooks.svelte';
 	let message = "Welcome to Svelte Learning!";
 	let count = 0;
 	$: doubleCount = count * 2;
@@ -59,4 +60,6 @@
 
 <h4>Derived Store</h4>
 <p>DoubleStoreCount: {$doubleStoreCount}</p>
+<h4>-------------------------------------------------------</h4>
+<LifecycleHooks />
 <h4>-------------------------------------------------------</h4>
