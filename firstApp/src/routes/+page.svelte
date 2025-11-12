@@ -6,6 +6,8 @@
 	import LifecycleHooks from '$lib/LifecycleHooks.svelte';
 	import Card from '$lib/Slots/Slot.svelte';
 	import MultipleSlots from '$lib/Slots/MultipleSlots.svelte';
+	import TODOData from '$lib/TodosData/Tododata.svelte'
+    import Tododata from '$lib/TodosData/Tododata.svelte';
 	let message = "Welcome to Svelte Learning!";
 	let count = 0;
 	$: doubleCount = count * 2;
@@ -78,4 +80,8 @@
  	<p>Today is sunny with a high of 25°C.</p>
  	<small slot="footer">Last updated 10 mins ago</small>
 </MultipleSlots>
+<h4>-------------------------------------------------------</h4>
+<h2>Fetching data (APIs, async/await)</h2>
+<Tododata />
+
 <h4>-------------------------------------------------------</h4>
