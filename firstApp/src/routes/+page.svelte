@@ -8,6 +8,7 @@
 	import MultipleSlots from '$lib/Slots/MultipleSlots.svelte';
 	import TODOData from '$lib/TodosData/Tododata.svelte'
     import Tododata from '$lib/TodosData/Tododata.svelte';
+	import ErrorHandlingDebugging from '$lib/ErrorHandlingDebugging.svelte';
 	let message = "Welcome to Svelte Learning!";
 	let count = 0;
 	$: doubleCount = count * 2;
@@ -83,5 +84,7 @@
 <h4>-------------------------------------------------------</h4>
 <h2>Fetching data (APIs, async/await)</h2>
 <Tododata />
-
+<h4>-------------------------------------------------------</h4>
+<h2>Error handling & debugging tools</h2>
+<ErrorHandlingDebugging />
 <h4>-------------------------------------------------------</h4>
